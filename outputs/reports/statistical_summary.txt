@@ -1,0 +1,145 @@
+EXPLORATORY DATA ANALYSIS REPORT
+============================================================
+
+Dataset Shape
+(2500, 14)
+
+Mean
+Student_ID                    1249.50000
+Gender                           0.51320
+Age                             20.47440
+Study_Hours_Per_Day              4.56592
+Attendance_Percent              79.88120
+Previous_Score                  69.23560
+Sleep_Hours                      6.74536
+Internet_Access                  0.85320
+Extracurricular_Activities       0.59360
+Assignments_Completed           12.43720
+Family_Income_Level              1.31280
+Parental_Education               0.91280
+Final_Score                     95.85400
+Performance_Level                1.07120
+dtype: float64
+
+Median
+Student_ID                    1249.5
+Gender                           1.0
+Age                             20.0
+Study_Hours_Per_Day              4.6
+Attendance_Percent              80.0
+Previous_Score                  70.0
+Sleep_Hours                      6.7
+Internet_Access                  1.0
+Extracurricular_Activities       1.0
+Assignments_Completed           12.0
+Family_Income_Level              2.0
+Parental_Education               1.0
+Final_Score                    100.0
+Performance_Level                1.0
+dtype: float64
+
+Mode
+Student_ID                      0.0
+Gender                          1.0
+Age                            18.0
+Study_Hours_Per_Day             3.3
+Attendance_Percent             69.0
+Previous_Score                 76.0
+Sleep_Hours                     7.2
+Internet_Access                 1.0
+Extracurricular_Activities      1.0
+Assignments_Completed           9.0
+Family_Income_Level             2.0
+Parental_Education              0.0
+Final_Score                   100.0
+Performance_Level               1.0
+Name: 0, dtype: float64
+
+Standard Deviation
+Student_ID                    721.832160
+Gender                          0.499926
+Age                             2.303968
+Study_Hours_Per_Day             2.041172
+Attendance_Percent             11.817366
+Previous_Score                 16.906307
+Sleep_Hours                     1.302301
+Internet_Access                 0.353977
+Extracurricular_Activities      0.491259
+Assignments_Completed           4.638304
+Family_Income_Level             0.781793
+Parental_Education              0.899733
+Final_Score                     7.030537
+Performance_Level               0.285242
+dtype: float64
+
+Variance
+Student_ID                    521041.666667
+Gender                             0.249926
+Age                                5.308268
+Study_Hours_Per_Day                4.166385
+Attendance_Percent               139.650147
+Previous_Score                   285.823222
+Sleep_Hours                        1.695989
+Internet_Access                    0.125300
+Extracurricular_Activities         0.241336
+Assignments_Completed             21.513862
+Family_Income_Level                0.611201
+Parental_Education                 0.809520
+Final_Score                       49.428455
+Performance_Level                  0.081363
+dtype: float64
+
+Minimum Values
+Student_ID                     0.0
+Gender                         0.0
+Age                           17.0
+Study_Hours_Per_Day            1.0
+Attendance_Percent            60.0
+Previous_Score                40.0
+Sleep_Hours                    4.5
+Internet_Access                0.0
+Extracurricular_Activities     0.0
+Assignments_Completed          5.0
+Family_Income_Level            0.0
+Parental_Education             0.0
+Final_Score                   62.0
+Performance_Level              0.0
+dtype: float64
+
+Maximum Values
+Student_ID                    2499.0
+Gender                           1.0
+Age                             24.0
+Study_Hours_Per_Day              8.0
+Attendance_Percent             100.0
+Previous_Score                  98.0
+Sleep_Hours                      9.0
+Internet_Access                  1.0
+Extracurricular_Activities       1.0
+Assignments_Completed           20.0
+Family_Income_Level              2.0
+Parental_Education               2.0
+Final_Score                    100.0
+Performance_Level                2.0
+dtype: float64
+
+Quartiles
+      Student_ID  Gender   Age  Study_Hours_Per_Day  Attendance_Percent  ...  Assignments_Completed  Family_Income_Level  Parental_Education  Final_Score  Performance_Level
+0.25      624.75     0.0  18.0                  2.9                69.0  ...                    8.0                  1.0                 0.0         93.0                1.0
+0.50     1249.50     1.0  20.0                  4.6                80.0  ...                   12.0                  2.0                 1.0        100.0                1.0
+0.75     1874.25     1.0  23.0                  6.3                90.0  ...                   17.0                  2.0                 2.0        100.0                1.0
+
+[3 rows x 14 columns]
+
+Complete Summary
+       Student_ID       Gender          Age  Study_Hours_Per_Day  ...  Family_Income_Level  Parental_Education  Final_Score  Performance_Level
+count  2500.00000  2500.000000  2500.000000          2500.000000  ...          2500.000000         2500.000000  2500.000000        2500.000000
+mean   1249.50000     0.513200    20.474400             4.565920  ...             1.312800            0.912800    95.854000           1.071200
+std     721.83216     0.499926     2.303968             2.041172  ...             0.781793            0.899733     7.030537           0.285242
+min       0.00000     0.000000    17.000000             1.000000  ...             0.000000            0.000000    62.000000           0.000000
+25%     624.75000     0.000000    18.000000             2.900000  ...             1.000000            0.000000    93.000000           1.000000
+50%    1249.50000     1.000000    20.000000             4.600000  ...             2.000000            1.000000   100.000000           1.000000
+75%    1874.25000     1.000000    23.000000             6.300000  ...             2.000000            2.000000   100.000000           1.000000
+max    2499.00000     1.000000    24.000000             8.000000  ...             2.000000            2.000000   100.000000           2.000000
+
+[8 rows x 14 columns]

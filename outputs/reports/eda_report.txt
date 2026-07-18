@@ -1,0 +1,94 @@
+
+============================================================
+EXPLORATORY DATA ANALYSIS REPORT
+============================================================
+
+PROJECT:
+Student Performance Analysis
+
+============================================================
+DATASET OVERVIEW
+============================================================
+
+Total Students            : 2500
+
+Average Final Score       : 95.85
+
+Highest Final Score       : 100
+
+Lowest Final Score        : 62
+
+Average Attendance        : 79.88 %
+
+Average Study Hours       : 4.57 Hours/Day
+
+Average Sleep Hours       : 6.75 Hours/Day
+
+============================================================
+KEY FINDINGS
+============================================================
+
+• Students scored an average of 95.85 marks.
+
+• Attendance remained around 79.88% on average.
+
+• Students studied approximately 4.57 hours daily.
+
+• Average sleep duration was 6.75 hours.
+
+• Most common performance category:
+  1
+
+============================================================
+CORRELATION ANALYSIS
+============================================================
+
+Strongest Positive Feature
+
+Feature     : Study_Hours_Per_Day
+
+Correlation : 0.558
+
+Weakest Feature
+
+Feature     : Performance_Level
+
+Correlation : -0.555
+
+============================================================
+OBSERVATIONS
+============================================================
+
+1. Students with higher previous scores generally achieved better final scores.
+
+2. Higher attendance showed a positive relationship with academic performance.
+
+3. Increased study hours were associated with improved final scores.
+
+4. Assignment completion also contributed positively to student performance.
+
+5. Sleep hours showed a moderate relationship with academic performance.
+
+============================================================
+RECOMMENDATIONS
+============================================================
+
+• Encourage regular attendance.
+
+• Promote consistent study habits.
+
+• Improve assignment completion rates.
+
+• Maintain a healthy balance between study and sleep.
+
+• Provide additional academic support for students with lower previous scores.
+
+============================================================
+CONCLUSION
+============================================================
+
+The exploratory data analysis identified meaningful relationships between study habits, attendance, previous academic performance, and final examination scores. Visualizations and statistical summaries indicate that these factors have a positive influence on student performance. The findings can help educators identify areas where students may benefit from additional support and guide data-driven academic improvement strategies.
+
+============================================================
+END OF REPORT
+============================================================
